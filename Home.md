@@ -4,7 +4,7 @@ This is a tool which can automatically generate a PEPA model for a given general
 
 Availability Modeling of Generalized k-out-of-n: G Warm Standby Systems With PEPA, Xiaoyue Wu, Jane Hillston, Cheng Feng, IEEE TRANSACTIONS ON SYSTEMS, MAN, AND CYBERNETICS: SYSTEMS.
 
-Specifically, to describe a generalized k-out-of- n:G warm standby system, one only needs to write a fairly simple file which describes the value of k, the number of repair facilities r, and the active mode failure rate λi, warm mode failure rate λ′i , repair rate μi , number of components Ni for each group in the following text format:    
+Specifically, to describe a generalized k-out-of- n:G warm standby system, one only needs to write a fairly simple file which describes the value of k, the number of repair facilities r, and the active mode failure rate λ_i, warm mode failure rate λ′i , repair rate μi , number of components Ni for each group in the following text format:    
 k   
 r   
 λ1, λ′1, μ1, N1   

@@ -2,7 +2,7 @@ Welcome to the wsp wiki!
 
 This is a tool which can automatically generate a PEPA model for a given generalized k-out-of-n: G warm standby system by following the generation rules introduced in the following paper:
 
-[Availability Modeling of Generalized k-Out-of-n:G Warm Standby Systems With PEPA](http://ieeexplore.ieee.org/document/7484705/), Xiaoyue Wu, Jane Hillston, Cheng Feng, IEEE TRANSACTIONS ON SYSTEMS, MAN, AND CYBERNETICS: SYSTEMS.
+[Availability Modeling of Generalized k-Out-of-n:G Warm Standby Systems With PEPA](http://ieeexplore.ieee.org/document/7484705/), Xiaoyue Wu, Jane Hillston, Cheng Feng, IEEE Transactions on systems, man, and cybernetics: systems.
 
 Specifically, to describe a generalized k-out-of- n:G warm standby system, one only needs to write a fairly simple file which describes the value of k, the number of repair facilities r, and the active mode failure rate λ_i, warm mode failure rate λ′_i , repair rate μ_i , number of components N_i for each group in the following text format:    
 k   
